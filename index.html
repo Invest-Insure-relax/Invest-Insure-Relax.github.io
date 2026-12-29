@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vishnu Agarwal | Mutual Funds &amp; Insurance Advisory</title>
+  <title>Vishnu Agarwal | Mutual Funds, Insurance &amp; Bonds Advisory</title>
   <style>
     :root {
       --navy-dark: #081528;
@@ -50,7 +50,7 @@
     }
 
     .container {
-      max-width: 940px;
+      max-width: 960px;
       width: 100%;
       margin: 0 auto;
       padding: 0 20px;
@@ -91,6 +91,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      flex-wrap: wrap;
     }
 
     .header-phone {
@@ -163,7 +164,7 @@
       font-weight: 700;
       color: #ffffff;
       line-height: 1.3;
-      max-width: 640px;
+      max-width: 680px;
       margin-bottom: 10px;
       letter-spacing: -0.02em;
     }
@@ -171,7 +172,7 @@
     .hero-band p {
       font-size: 14px;
       color: #cbd5e1;
-      max-width: 560px;
+      max-width: 600px;
     }
 
     /* Trust Strip Overlapping Hero Wave */
@@ -210,13 +211,13 @@
       background: var(--blue);
     }
 
-    /* Advisory Cards */
+    /* Sections */
     main {
       flex: 1;
     }
 
     .section {
-      padding: 28px 0 26px;
+      padding: 26px 0 18px;
     }
 
     .section-label {
@@ -230,7 +231,7 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 15px;
     }
 
@@ -273,13 +274,130 @@
       color: var(--muted);
     }
 
+    /* About / Perspective Band */
+    .about-box {
+      background: rgba(255, 255, 255, 0.97);
+      border: 1px solid var(--blue-border);
+      border-left: 4px solid var(--blue);
+      border-radius: 9px;
+      padding: 22px 22px;
+      box-shadow: 0 4px 16px rgba(15, 37, 68, 0.04);
+    }
+
+    .about-box h2 {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .about-box p {
+      font-size: 13.5px;
+      color: #334155;
+      margin-bottom: 10px;
+    }
+
+    .about-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Partners Grid */
+    .partner-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .partner-card {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--blue-border);
+      border-radius: 9px;
+      padding: 16px 18px;
+      box-shadow: 0 3px 12px rgba(15, 37, 68, 0.03);
+    }
+
+    .partner-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--blue);
+      background: var(--blue-soft);
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 7px;
+    }
+
+    .partner-card h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .partner-card p {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Tools Grid */
+    .tool-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .tool-card {
+      background: #ffffff;
+      border: 1px solid var(--blue-border);
+      border-radius: 9px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 4px 14px rgba(15, 37, 68, 0.04);
+    }
+
+    .tool-card h3 {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .tool-card p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .btn-tool {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: fit-content;
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #ffffff;
+      background: var(--blue);
+      padding: 7px 14px;
+      border-radius: 6px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-tool:hover {
+      background: #1e40af;
+    }
+
     /* Contact Card */
     .contact-card {
       background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 65%, #163d73 100%);
       color: #ffffff;
       border-radius: 10px;
       padding: 26px;
-      margin: 6px 0 34px;
+      margin: 14px 0 34px;
       box-shadow: 0 12px 28px rgba(8, 21, 40, 0.14);
     }
 
@@ -372,9 +490,9 @@
 
     /* Footer */
     footer {
-      background: rgba(255, 255, 255, 0.86);
+      background: rgba(255, 255, 255, 0.88);
       border-top: 1px solid var(--blue-border);
-      padding: 20px 0 28px;
+      padding: 20px 0 34px;
       font-size: 12px;
       color: var(--muted);
     }
@@ -399,9 +517,74 @@
       line-height: 1.5;
       color: #64748b;
     }
+
+    /* In-Browser Edit Mode Controls */
+    .edit-controls {
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      z-index: 9999;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-edit {
+      background: #0f172a;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-download {
+      display: none;
+      background: var(--blue);
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.35);
+    }
+
+    .edit-banner {
+      display: none;
+      background: #fef3c7;
+      color: #92400e;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-bottom: 1px solid #fcd34d;
+    }
+
+    body.editing .edit-banner {
+      display: block;
+    }
+
+    body.editing .btn-download {
+      display: inline-block;
+    }
+
+    body.editing [contenteditable="true"] {
+      outline: 1.5px dashed #3b82f6;
+      outline-offset: 2px;
+      border-radius: 3px;
+    }
   </style>
 </head>
 <body>
+
+  <div class="edit-banner">
+    Edit Mode is ON — Click any text to edit directly, then click "Download Updated HTML" at bottom-left.
+  </div>
 
   <!-- Full-Page Subtle Wave Backdrop -->
   <svg class="bg-waves" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
@@ -412,15 +595,15 @@
   <header>
     <div class="container nav-inner">
       <div>
-        <div class="brand-name">Vishnu Agarwal</div>
-        <div class="brand-sub">AMFI Registered Mutual Fund Distributor (ARN 293112) &amp; Insurance Advisor</div>
+        <div class="brand-name editable">Vishnu Agarwal</div>
+        <div class="brand-sub editable">AMFI Registered Mutual Fund Distributor (ARN 293112) &amp; Insurance Advisor</div>
       </div>
       <div class="nav-right">
         <a href="#" class="header-phone phone-link" title="Call directly">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
           </svg>
-          <span class="phone-display">+91 98000 00000</span>
+          <span class="phone-display">+91 98452 92617</span>
         </a>
         <a href="#contact" class="btn-nav">Connect</a>
       </div>
@@ -430,9 +613,9 @@
   <!-- Rich Navy Hero Band with Wave Cutout -->
   <section class="hero-band">
     <div class="container">
-      <span class="pill">Structured Wealth &amp; Risk Protection</span>
-      <h1>Goal-based mutual fund investments and insurance planning for individuals and businesses.</h1>
-      <p>Disciplined asset allocation and tailored risk cover built around your timelines, tax efficiency, and family or corporate milestones.</p>
+      <span class="pill editable">Structured Wealth &amp; Risk Protection</span>
+      <h1 class="editable">Goal-based mutual fund investments, bonds, and insurance planning for individuals and businesses.</h1>
+      <p class="editable">Disciplined asset allocation and tailored risk cover built around your timelines, tax efficiency, and family or corporate milestones.</p>
     </div>
     <svg class="hero-wave-bottom" viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
       <path d="M0 24C360 64 720 -12 1080 28C1260 48 1380 44 1440 36V60H0V24Z" fill="#f5f8fc" />
@@ -442,75 +625,141 @@
   <!-- Overlapping Credibility Strip -->
   <div class="container trust-strip">
     <div class="trust-box">
-      <div class="trust-item"><span class="trust-dot"></span> AMFI Regd. Distributor (ARN 293112)</div>
-      <div class="trust-item"><span class="trust-dot"></span> Mutual Funds &amp; SIPs</div>
-      <div class="trust-item"><span class="trust-dot"></span> Life, Health &amp; General Insurance</div>
-      <div class="trust-item"><span class="trust-dot"></span> Corporate Risk Solutions</div>
+      <div class="trust-item"><span class="trust-dot"></span> <span class="editable">AMFI Regd. Distributor (ARN 293112)</span></div>
+      <div class="trust-item"><span class="trust-dot"></span> <span class="editable">Mutual Funds &amp; SIPs</span></div>
+      <div class="trust-item"><span class="trust-dot"></span> <span class="editable">Life, Health &amp; General Insurance</span></div>
+      <div class="trust-item"><span class="trust-dot"></span> <span class="editable">Secured Bonds &amp; NCDs</span></div>
     </div>
   </div>
 
   <main class="container">
+
+    <!-- Advisory Areas -->
     <section id="solutions" class="section">
       <div class="section-label">Advisory Areas</div>
       <div class="grid">
         <div class="card">
           <div class="card-icon">
-            <!-- Shield / Horizon Icon -->
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
             </svg>
           </div>
-          <h3>Retirement Planning</h3>
-          <p>Long-term SIP wealth accumulation and inflation-adjusted income strategies for financial independence.</p>
+          <h3 class="editable">Retirement Planning</h3>
+          <p class="editable">Long-term SIP wealth accumulation and inflation-adjusted income strategies for financial independence.</p>
         </div>
 
         <div class="card">
           <div class="card-icon">
-            <!-- Graduation / Milestone Icon -->
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
             </svg>
           </div>
-          <h3>Children's Future</h3>
-          <p>Dedicated education and milestone portfolios backed by life cover to keep goals protected.</p>
+          <h3 class="editable">Children's Future</h3>
+          <p class="editable">Dedicated education and milestone portfolios backed by life cover to keep goals protected.</p>
         </div>
 
         <div class="card">
           <div class="card-icon">
-            <!-- Tax / Percent Shield Icon -->
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
             </svg>
           </div>
-          <h3>Tax Saving</h3>
-          <p>ELSS mutual funds, health insurance, and life cover aligned with prevailing income tax provisions.</p>
+          <h3 class="editable">Tax Saving &amp; Bonds</h3>
+          <p class="editable">ELSS mutual funds, health and life cover aligned with tax provisions, plus secured bonds and NCDs for predictable income.</p>
         </div>
 
         <div class="card">
           <div class="card-icon">
-            <!-- Corporate Building Icon -->
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M8 10h.01"/><path d="M16 10h.01"/><path d="M8 14h.01"/><path d="M16 14h.01"/>
             </svg>
           </div>
-          <h3>Corporate &amp; Key Man</h3>
-          <p>Key Man insurance, employee group cover, and structured corporate tax-planning solutions.</p>
+          <h3 class="editable">Corporate &amp; Key Man</h3>
+          <p class="editable">Key Man insurance, employee group health cover, and structured corporate risk-planning solutions.</p>
         </div>
       </div>
     </section>
 
+    <!-- Corporate Background & Why Start Early -->
+    <section id="about" class="section">
+      <div class="about-box">
+        <h2 class="editable">Why Plan Early — A Perspective from 25+ Years in Banking &amp; Credit Risk</h2>
+        <p class="editable">Before moving into independent financial distribution, I spent over two decades on the lending and credit risk side at reputed banks. Seeing borrowing patterns up close makes one lesson clear: many families and businesses end up paying heavy interest on loans simply because liquidity and protection were not planned early.</p>
+        <p class="editable">Starting investments early allows compounding to build personal wealth steadily, reducing dependence on high-cost borrowing later. Likewise, taking life and health insurance early helps lock in lower premiums, avoids waiting-period gaps, and ensures cover is in place before health or age changes make underwriting harder.</p>
+      </div>
+    </section>
+
+    <!-- Insurance & Bond Partners -->
+    <section id="partners" class="section">
+      <div class="section-label">Insurance &amp; Bond Platforms</div>
+      <div class="partner-grid">
+        <div class="partner-card">
+          <span class="partner-tag">Life Insurance</span>
+          <h3 class="editable">HDFC Life Insurance</h3>
+          <p class="editable">One of India's established private-sector life insurers, promoted by HDFC Bank, offering term protection, savings, and retirement plans.</p>
+        </div>
+
+        <div class="partner-card">
+          <span class="partner-tag">Health Insurance</span>
+          <h3 class="editable">Niva Bupa Health Insurance</h3>
+          <p class="editable">A dedicated standalone health insurer specializing in retail family floater policies, senior health plans, and corporate group covers.</p>
+        </div>
+
+        <div class="partner-card">
+          <span class="partner-tag">General Insurance</span>
+          <h3 class="editable">The Oriental Insurance Company</h3>
+          <p class="editable">A public-sector general insurer owned by the Government of India, with a long-standing nationwide network for motor, health, and property cover.</p>
+        </div>
+
+        <div class="partner-card">
+          <span class="partner-tag">General Insurance</span>
+          <h3 class="editable">ICICI Lombard General Insurance</h3>
+          <p class="editable">One of India's largest private-sector general insurers, providing motor, health, travel, and commercial business insurance solutions.</p>
+        </div>
+
+        <div class="partner-card">
+          <span class="partner-tag">Secured Bonds &amp; NCDs</span>
+          <h3 class="editable">Yubi Bonds</h3>
+          <p class="editable">An Indian fixed-income and debt-market platform offering access to corporate bonds and secured non-convertible debentures (NCDs) for diversified debt allocation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free Interactive Tools -->
+    <section id="tools" class="section">
+      <div class="section-label">Free Interactive Utilities</div>
+      <div class="tool-grid">
+        <div class="tool-card">
+          <div>
+            <h3 class="editable">Retirement Readiness Calculator</h3>
+            <p class="editable">Explore your retirement corpus goals, monthly savings trajectory, and financial preparedness with Wealth Copilot.</p>
+          </div>
+          <a href="https://vishnu19752014.github.io/Utilities_galore/wealth-copilot.html" target="_blank" rel="noopener noreferrer" class="btn-tool">Open Retirement Calculator →</a>
+        </div>
+
+        <div class="tool-card">
+          <div>
+            <h3 class="editable">5-Minute Workday Reset</h3>
+            <p class="editable">A quick physiological breathwork reset and 25-minute focus companion to clear mental clutter and regain calm clarity.</p>
+          </div>
+          <a href="https://vishnu19752014.github.io/Utilities_galore/" target="_blank" rel="noopener noreferrer" class="btn-tool">Open 5-Minute Reset →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Card -->
     <section id="contact" class="contact-card">
       <div class="contact-top">
         <div>
-          <h2>Start a Conversation</h2>
-          <p>Message on WhatsApp, call directly, or write to me anytime.</p>
+          <h2 class="editable">Start a Conversation</h2>
+          <p class="editable">Message on WhatsApp, call directly, or write to me anytime.</p>
         </div>
         <div class="direct-channels">
           <a href="#" class="direct-pill phone-link" title="Tap to call">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
             </svg>
-            <span class="phone-display">+91 98000 00000</span>
+            <span class="phone-display">+91 98452 92617</span>
           </a>
           <a href="mailto:vishnu.agarwal@gmail.com" class="direct-pill" title="Send an email">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -527,7 +776,7 @@
           type="text"
           id="userMessage"
           class="contact-input"
-          placeholder="e.g., Looking for retirement SIP or Key Man insurance..."
+          placeholder="e.g., Looking for retirement SIP, health cover, or secured bonds..."
           aria-label="Your message"
         />
         <button type="button" class="btn-wa" onclick="sendWhatsApp()">
@@ -539,19 +788,23 @@
 
   <footer>
     <div class="container">
-      <div class="reg-line">
+      <div class="reg-line editable">
         Vishnu Agarwal &bull; AMFI Registered Mutual Fund Distributor (ARN 293112) &bull; Licensed Life, Health &amp; General Insurance Advisor &bull; <a href="mailto:vishnu.agarwal@gmail.com">vishnu.agarwal@gmail.com</a>
       </div>
-      <p class="disclaimer">
-        <strong>Mutual Fund Disclaimer:</strong> Mutual Fund investments are subject to market risks, read all scheme related documents carefully. The NAVs of the schemes may go up or down depending upon the factors and forces affecting the securities market including the fluctuations in the interest rates. Past performance of the sponsors/AMC/Mutual Fund does not guarantee future performance of the schemes. Insurance is the subject matter of solicitation.
+      <p class="disclaimer editable">
+        <strong>Mutual Fund Disclaimer:</strong> Mutual Fund investments are subject to market risks, read all scheme related documents carefully. The NAVs of the schemes may go up or down depending upon the factors and forces affecting the securities market including the fluctuations in the interest rates. Past performance of the sponsors/AMC/Mutual Fund does not guarantee future performance of the schemes. Insurance is the subject matter of solicitation. Investments in corporate bonds and NCDs carry credit and interest rate risks; please read offer documents carefully before investing.
       </p>
     </div>
   </footer>
 
-  <script>
-    // Replace 9800000000 below with your 10-digit mobile number
-    const MOBILE_10_DIGIT = "9845292617";
+  <!-- In-Browser Edit Controls -->
+  <div class="edit-controls">
+    <button type="button" id="toggleEditBtn" class="btn-edit" onclick="toggleEditMode()">Edit Mode: OFF</button>
+    <button type="button" class="btn-download" onclick="downloadUpdatedHTML()">Download Updated HTML</button>
+  </div>
 
+  <script>
+    const MOBILE_10_DIGIT = "9845292617";
     const fullNumber = `91${MOBILE_10_DIGIT}`;
     const formattedNumber = `+91 ${MOBILE_10_DIGIT.slice(0, 5)} ${MOBILE_10_DIGIT.slice(5)}`;
 
@@ -566,9 +819,36 @@
       const input = document.getElementById("userMessage").value.trim();
       const text = input
         ? `Hello Vishnu, ${input}`
-        : "Hello Vishnu, I would like to discuss mutual fund / insurance planning.";
+        : "Hello Vishnu, I would like to discuss mutual fund / insurance / bond planning.";
       const url = `https://wa.me/${fullNumber}?text=${encodeURIComponent(text)}`;
       window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    let isEditing = false;
+    function toggleEditMode() {
+      isEditing = !isEditing;
+      document.body.classList.toggle("editing", isEditing);
+      document.getElementById("toggleEditBtn").textContent = isEditing ? "Edit Mode: ON" : "Edit Mode: OFF";
+      document.querySelectorAll(".editable").forEach(el => {
+        el.contentEditable = isEditing ? "true" : "false";
+      });
+    }
+
+    function downloadUpdatedHTML() {
+      // Turn off editing attributes before saving clean HTML
+      const clone = document.documentElement.cloneNode(true);
+      clone.querySelector("body").classList.remove("editing");
+      clone.querySelector("#toggleEditBtn").textContent = "Edit Mode: OFF";
+      clone.querySelectorAll("[contenteditable]").forEach(el => {
+        el.removeAttribute("contenteditable");
+      });
+      const htmlContent = "<!DOCTYPE html>\n" + clone.outerHTML;
+      const blob = new Blob([htmlContent], { type: "text/html" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "index.html";
+      a.click();
+      URL.revokeObjectURL(a.href);
     }
   </script>
 </body>
