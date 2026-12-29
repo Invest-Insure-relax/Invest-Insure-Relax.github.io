@@ -60,9 +60,9 @@
     header {
       background: var(--navy-dark);
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      position: sticky;
-      top: 0;
+      position: relative;
       z-index: 20;
+      padding-top: 4px;
     }
 
     .nav-inner {
@@ -492,7 +492,7 @@
     footer {
       background: rgba(255, 255, 255, 0.88);
       border-top: 1px solid var(--blue-border);
-      padding: 20px 0 34px;
+      padding: 20px 0 60px;
       font-size: 12px;
       color: var(--muted);
     }
@@ -577,6 +577,34 @@
       outline: 1.5px dashed #3b82f6;
       outline-offset: 2px;
       border-radius: 3px;
+    }
+
+    /* Mobile Adjustments */
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 16px;
+      }
+      .nav-inner {
+        padding: 16px 0 14px;
+        gap: 10px;
+      }
+      .brand-name {
+        font-size: 17px;
+        line-height: 1.3;
+      }
+      .brand-sub {
+        font-size: 11px;
+        line-height: 1.4;
+      }
+      .edit-controls {
+        bottom: 10px;
+        left: 10px;
+      }
+      .btn-edit {
+        padding: 6px 10px;
+        font-size: 11px;
+        opacity: 0.78;
+      }
     }
   </style>
 </head>
@@ -742,7 +770,7 @@
             <h3 class="editable">5-Minute Workday Reset</h3>
             <p class="editable">A quick physiological breathwork reset and 25-minute focus companion to clear mental clutter and regain calm clarity.</p>
           </div>
-          <a href="https://vishnu19752014.github.io/Utilities_galore/New_5_minute_workday_reset_25_min_focus_companion.html/" target="_blank" rel="noopener noreferrer" class="btn-tool">Open 5-Minute Reset →</a>
+          <a href="https://vishnu19752014.github.io/Utilities_galore/New_5_minute_workday_reset_25_min_focus_companion.html" target="_blank" rel="noopener noreferrer" class="btn-tool">Open 5-Minute Reset →</a>
         </div>
       </div>
     </section>
@@ -835,7 +863,6 @@
     }
 
     function downloadUpdatedHTML() {
-      // Turn off editing attributes before saving clean HTML
       const clone = document.documentElement.cloneNode(true);
       clone.querySelector("body").classList.remove("editing");
       clone.querySelector("#toggleEditBtn").textContent = "Edit Mode: OFF";
